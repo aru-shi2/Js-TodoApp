@@ -6,7 +6,7 @@
 }
 
 body {
-  background-color: #757ea1;
+  background-color: #b0bd92;
   display: flex;
   justify-content: center;
   align-items: flex-start;
@@ -50,7 +50,7 @@ body {
 .container button {
   width: 100%;
   padding: 10px;
-  background-color: #273c75;
+  background-color: #485b94;
   color: white;
   font-weight: 500;
   font-size: 1rem;
@@ -65,26 +65,15 @@ body {
   background-color: #40739e;
 }
 
-.todos{
-    display: flex;
-   justify-content: space-between;
+ul{
+  padding-left: 8px;
+  list-style: none;
 }
-.todos p{
-    font-size: large;
-    font-weight: 500;
-}
-.todos .left{
+
+li{
   display: flex;
-  gap: 5px;
-}
-.todos #check{
-  width: 50px;
-  align-self: start;
-}
-.todos .btns{
-    display: flex;
-    gap: 5px;
-    width: 20%;
+  justify-content: space-between;
+  font-size: large;
 }
 
 @media (max-width: 480px) {
