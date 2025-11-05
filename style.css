@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: #757ea1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px 20px;
+  color: #2f3640;
+}
+
+.container {
+  background: #fff;
+  width: 50%;
+  padding: 24px 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.container h1 {
+  text-align: center;
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  color: #273c75;
+  letter-spacing: 0.5px;
+}
+
+.container input {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 1rem;
+  border: 1px solid #dcdde1;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.2s;
+  margin-bottom: 12px;
+}
+
+.container input:focus {
+  border-color: #718093;
+  box-shadow: 0 0 0 3px rgba(113, 128, 147, 0.15);
+}
+
+.container button {
+  width: 100%;
+  padding: 10px;
+  background-color: #273c75;
+  color: white;
+  font-weight: 500;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.25s;
+  margin-bottom: 30px;
+}
+
+.container button:hover {
+  background-color: #40739e;
+}
+
+.todos{
+    display: flex;
+   justify-content: space-between;
+}
+.todos p{
+    font-size: large;
+    font-weight: 500;
+}
+.todos .left{
+  display: flex;
+  gap: 5px;
+}
+.todos #check{
+  width: 50px;
+  align-self: start;
+}
+.todos .btns{
+    display: flex;
+    gap: 5px;
+    width: 20%;
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 20px 16px;
+  }
+
+  .container h1 {
+    font-size: 1.4rem;
+  }
+
+  .container input,
+  .container button {
+    font-size: 0.95rem;
+  }
+}
